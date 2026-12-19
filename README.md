@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Collection of NetApp APIs for cloud data services, storage management, and infrastructure.
+NetApp provides a comprehensive suite of data services and storage management solutions, enabling enterprises to manage cloud volumes, Kubernetes-native data protection, object storage, and on‑premises infrastructure through a range of REST and JSON‑RPC APIs. Their platform spans Cloud Volumes Service, Astra Control, StorageGRID, BlueXP Automation, Active IQ, SnapCenter and more, offering automation, monitoring, and analytics across hybrid‑cloud environments.
 
 **Areas:** Cloud · Data Management · Hybrid Cloud · Infrastructure · Storage · Fortune 500
 
@@ -107,7 +107,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Netapp Agentic Access](https://apis.io/agentic-access/netapp/netapp-agentic-access/)
+- [NetApp Agentic Access](https://apis.io/agentic-access/netapp/netapp-agentic-access/)
 
 #### JSON Schema (32)
 
@@ -144,23 +144,23 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Netapp Ontap Aggregate Reference Structure](https://apis.io/json-structure/netapp/netapp-ontap-aggregate-reference-structure/)
-- [Netapp Ontap Aggregate Structure](https://apis.io/json-structure/netapp/netapp-ontap-aggregate-structure/)
-- [Netapp Ontap Cluster Node Reference Structure](https://apis.io/json-structure/netapp/netapp-ontap-cluster-node-reference-structure/)
-- [Netapp Ontap Cluster Node Structure](https://apis.io/json-structure/netapp/netapp-ontap-cluster-node-structure/)
-- [Netapp Ontap Cluster Structure](https://apis.io/json-structure/netapp/netapp-ontap-cluster-structure/)
-- [Netapp Ontap Collection Links Structure](https://apis.io/json-structure/netapp/netapp-ontap-collection-links-structure/)
-- [Netapp Ontap Error Response Structure](https://apis.io/json-structure/netapp/netapp-ontap-error-response-structure/)
-- [Netapp Ontap Job Link Structure](https://apis.io/json-structure/netapp/netapp-ontap-job-link-structure/)
-- [Netapp Ontap License Structure](https://apis.io/json-structure/netapp/netapp-ontap-license-structure/)
-- [Netapp Ontap Network Interface Structure](https://apis.io/json-structure/netapp/netapp-ontap-network-interface-structure/)
-- [Netapp Ontap Self Link Structure](https://apis.io/json-structure/netapp/netapp-ontap-self-link-structure/)
-- [Netapp Ontap Snapshot Structure](https://apis.io/json-structure/netapp/netapp-ontap-snapshot-structure/)
-- [Netapp Ontap Svm Reference Structure](https://apis.io/json-structure/netapp/netapp-ontap-svm-reference-structure/)
-- [Netapp Ontap Svm Structure](https://apis.io/json-structure/netapp/netapp-ontap-svm-structure/)
-- [Netapp Ontap Volume Reference Structure](https://apis.io/json-structure/netapp/netapp-ontap-volume-reference-structure/)
-- [Netapp Ontap Volume Structure](https://apis.io/json-structure/netapp/netapp-ontap-volume-structure/)
-- [Netapp Structure](https://apis.io/json-structure/netapp/netapp-structure/)
+- [NetApp Ontap Aggregate Reference Structure](https://apis.io/json-structure/netapp/netapp-ontap-aggregate-reference-structure/)
+- [NetApp Ontap Aggregate Structure](https://apis.io/json-structure/netapp/netapp-ontap-aggregate-structure/)
+- [NetApp Ontap Cluster Node Reference Structure](https://apis.io/json-structure/netapp/netapp-ontap-cluster-node-reference-structure/)
+- [NetApp Ontap Cluster Node Structure](https://apis.io/json-structure/netapp/netapp-ontap-cluster-node-structure/)
+- [NetApp Ontap Cluster Structure](https://apis.io/json-structure/netapp/netapp-ontap-cluster-structure/)
+- [NetApp Ontap Collection Links Structure](https://apis.io/json-structure/netapp/netapp-ontap-collection-links-structure/)
+- [NetApp Ontap Error Response Structure](https://apis.io/json-structure/netapp/netapp-ontap-error-response-structure/)
+- [NetApp Ontap Job Link Structure](https://apis.io/json-structure/netapp/netapp-ontap-job-link-structure/)
+- [NetApp Ontap License Structure](https://apis.io/json-structure/netapp/netapp-ontap-license-structure/)
+- [NetApp Ontap Network Interface Structure](https://apis.io/json-structure/netapp/netapp-ontap-network-interface-structure/)
+- [NetApp Ontap Self Link Structure](https://apis.io/json-structure/netapp/netapp-ontap-self-link-structure/)
+- [NetApp Ontap Snapshot Structure](https://apis.io/json-structure/netapp/netapp-ontap-snapshot-structure/)
+- [NetApp Ontap Svm Reference Structure](https://apis.io/json-structure/netapp/netapp-ontap-svm-reference-structure/)
+- [NetApp Ontap Svm Structure](https://apis.io/json-structure/netapp/netapp-ontap-svm-structure/)
+- [NetApp Ontap Volume Reference Structure](https://apis.io/json-structure/netapp/netapp-ontap-volume-reference-structure/)
+- [NetApp Ontap Volume Structure](https://apis.io/json-structure/netapp/netapp-ontap-volume-structure/)
+- [NetApp Structure](https://apis.io/json-structure/netapp/netapp-structure/)
 
 #### JSON-LD (2)
 
@@ -179,22 +179,22 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Netapp Ontap Aggregate Example](https://apis.io/examples/netapp/netapp-ontap-aggregate-example/)
-- [Netapp Ontap Aggregate Reference Example](https://apis.io/examples/netapp/netapp-ontap-aggregate-reference-example/)
-- [Netapp Ontap Cluster Example](https://apis.io/examples/netapp/netapp-ontap-cluster-example/)
-- [Netapp Ontap Cluster Node Example](https://apis.io/examples/netapp/netapp-ontap-cluster-node-example/)
-- [Netapp Ontap Cluster Node Reference Example](https://apis.io/examples/netapp/netapp-ontap-cluster-node-reference-example/)
-- [Netapp Ontap Collection Links Example](https://apis.io/examples/netapp/netapp-ontap-collection-links-example/)
-- [Netapp Ontap Error Response Example](https://apis.io/examples/netapp/netapp-ontap-error-response-example/)
-- [Netapp Ontap Job Link Example](https://apis.io/examples/netapp/netapp-ontap-job-link-example/)
-- [Netapp Ontap License Example](https://apis.io/examples/netapp/netapp-ontap-license-example/)
-- [Netapp Ontap Network Interface Example](https://apis.io/examples/netapp/netapp-ontap-network-interface-example/)
-- [Netapp Ontap Self Link Example](https://apis.io/examples/netapp/netapp-ontap-self-link-example/)
-- [Netapp Ontap Snapshot Example](https://apis.io/examples/netapp/netapp-ontap-snapshot-example/)
-- [Netapp Ontap Svm Example](https://apis.io/examples/netapp/netapp-ontap-svm-example/)
-- [Netapp Ontap Svm Reference Example](https://apis.io/examples/netapp/netapp-ontap-svm-reference-example/)
-- [Netapp Ontap Volume Example](https://apis.io/examples/netapp/netapp-ontap-volume-example/)
-- [Netapp Ontap Volume Reference Example](https://apis.io/examples/netapp/netapp-ontap-volume-reference-example/)
+- [NetApp Ontap Aggregate Example](https://apis.io/examples/netapp/netapp-ontap-aggregate-example/)
+- [NetApp Ontap Aggregate Reference Example](https://apis.io/examples/netapp/netapp-ontap-aggregate-reference-example/)
+- [NetApp Ontap Cluster Example](https://apis.io/examples/netapp/netapp-ontap-cluster-example/)
+- [NetApp Ontap Cluster Node Example](https://apis.io/examples/netapp/netapp-ontap-cluster-node-example/)
+- [NetApp Ontap Cluster Node Reference Example](https://apis.io/examples/netapp/netapp-ontap-cluster-node-reference-example/)
+- [NetApp Ontap Collection Links Example](https://apis.io/examples/netapp/netapp-ontap-collection-links-example/)
+- [NetApp Ontap Error Response Example](https://apis.io/examples/netapp/netapp-ontap-error-response-example/)
+- [NetApp Ontap Job Link Example](https://apis.io/examples/netapp/netapp-ontap-job-link-example/)
+- [NetApp Ontap License Example](https://apis.io/examples/netapp/netapp-ontap-license-example/)
+- [NetApp Ontap Network Interface Example](https://apis.io/examples/netapp/netapp-ontap-network-interface-example/)
+- [NetApp Ontap Self Link Example](https://apis.io/examples/netapp/netapp-ontap-self-link-example/)
+- [NetApp Ontap Snapshot Example](https://apis.io/examples/netapp/netapp-ontap-snapshot-example/)
+- [NetApp Ontap Svm Example](https://apis.io/examples/netapp/netapp-ontap-svm-example/)
+- [NetApp Ontap Svm Reference Example](https://apis.io/examples/netapp/netapp-ontap-svm-reference-example/)
+- [NetApp Ontap Volume Example](https://apis.io/examples/netapp/netapp-ontap-volume-example/)
+- [NetApp Ontap Volume Reference Example](https://apis.io/examples/netapp/netapp-ontap-volume-reference-example/)
 
 #### Collections (7)
 
@@ -208,38 +208,39 @@ Postman and Open Collection request collections.
 - [NetApp ONTAP REST Aggregates SVMs API](https://apis.io/collections/netapp/open-netapp-svms-api/)
 - [NetApp ONTAP REST Aggregates Volumes API](https://apis.io/collections/netapp/open-netapp-volumes-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [NetApp — jsonschema rules](https://apis.io/rules/netapp/netapp-jsonschema-spectral-rules/)
+- [NetApp API Rules](https://apis.io/rules/netapp/netapp-rules/)
 - [NetApp API Rules](https://apis.io/rules/netapp/netapp-spectral-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Netapp Authentication](https://apis.io/security/netapp/netapp-authentication/)
-- [Netapp Domain Security](https://apis.io/security/netapp/netapp-domain-security/)
-- [Netapp Trust Center](https://apis.io/security/netapp/netapp-trust-center/)
+- [NetApp Authentication](https://apis.io/security/netapp/netapp-authentication/)
+- [NetApp Domain Security](https://apis.io/security/netapp/netapp-domain-security/)
+- [NetApp Trust Center](https://apis.io/security/netapp/netapp-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Netapp Plans Pricing](https://apis.io/plans/netapp/netapp-plans-pricing/)
+- [NetApp Plans Pricing](https://apis.io/plans/netapp/netapp-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Netapp Rate Limits](https://apis.io/rate-limits/netapp/netapp-rate-limits/)
+- [NetApp Rate Limits](https://apis.io/rate-limits/netapp/netapp-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Netapp Finops](https://apis.io/finops/netapp/netapp-finops/)
+- [NetApp Finops](https://apis.io/finops/netapp/netapp-finops/)
 
 ## Where to find this API
 
@@ -248,22 +249,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://netapp.com)
 - [Support](https://www.netapp.com/support-and-training/)
 - [Blog](https://netapp.io/)
+- [Compliance](https://trust.netapp.com/)
 - [GitHub](https://github.com/NetApp)
 
 ## API Evangelist rating
 
-**Kin Score 38.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 39.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 63.3 |
-| Contract quality | 58.2 |
+| Discoverability | 56.7 |
+| Contract quality | 68.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 15.8 |
+| Access clarity | 19.1 |
 
-**Agent readiness 21.0** — agent-aware
+**Agent readiness 26.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -274,7 +276,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -286,8 +288,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/netapp/](https://apis.io/providers/netapp/).
 
